@@ -1,79 +1,79 @@
 #EXTM3U url-tvg="http://teleguide.info"
 
 #EXTINF:-1 tvg-name="1TV" group-title="Информационный",Первый канал
-https://1tv.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="RTR_REG" group-title="Информационный",Россия 1
-https://smotrim.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="NTV" group-title="Информационный",НТВ
-https://cdnvideo.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="Piter5_RUS" group-title="Информационный",Пятый канал
-https://cdnvideo.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="Ves24" group-title="Информационный",Россия 24
-https://smotrim.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="OTR" group-title="Информационный",ОТР
-https://cdnvideo.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="TVC_REG" group-title="Информационный",ТВ Центр
-https://cdnvideo.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="MIR" group-title="Информационный",Мир
-https://cdnvideo.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="1Pskov" group-title="Информационный",Первый Псковский
 https://mediacdn.ru
 
 #EXTINF:-1 tvg-name="Izvestiy" group-title="Информационный",Известия
-https://cdnvideo.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="RenTV_REG" group-title="Развлечения",Рен ТВ
-https://cdnvideo.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="STS" group-title="Развлечения",СТС
-https://cdnvideo.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="DOMASHNIY" group-title="Развлечения",Домашний
-https://cdnvideo.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="Friday" group-title="Развлечения",Пятница
-https://cdnvideo.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="ZVEZDA" group-title="Развлечения",Звезда
-https://cdnvideo.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="TNT_REG" group-title="Развлечения",ТНТ
-https://cdnvideo.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="Komedia1" group-title="Развлечения",Комедия
-https://yandex.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="Karusel" group-title="Детское",Карусель
-https://cdnvideo.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="sovetclass" group-title="Кино",Советская киноклассика
-https://yandex.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="ntv+4" group-title="Кино",Киносвидание
-https://yandex.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="Komedia" group-title="Кино",Кинокомедия
-https://yandex.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="MosfilmZol" group-title="Кино",Золотая коллекция
-https://yandex.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="Hollywood" group-title="Кино",Голливуд
-https://yandex.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="DetectiveJam" group-title="Кино",Детектив Jam
-https://yandex.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="Kinokult" group-title="Кино",Кинокульт
-https://yandex.ru
+https://iptvru.org
 
 #EXTINF:-1 tvg-name="MUZ_TVnew" group-title="Музыка",Муз ТВ
-https://cdnvideo.ru
+https://iptvru.org
