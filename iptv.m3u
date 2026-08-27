@@ -1,49 +1,79 @@
-#EXTM3U url-tvg="http://pskovline.tv/epg/jtv.zip" m3uautoload=1 cache=500 deinterlace=8 aspect-ratio=none tvg-shift=0
-#EXTINF:-1 tvg-name="1TV" deinterlace=6 group-title="Информационный" ,Первый канал
-udp://@239.1.35.5:1234
-#EXTINF:-1 tvg-name="RTR_REG" deinterlace=6 group-title="Информационный" ,Россия 1
-udp://@239.1.35.35:1234
-#EXTINF:-1 tvg-name="NTV" group-title="Информационный" ,НТВ
-udp://@235.60.101.13:2015
-#EXTINF:-1 tvg-name="Piter5_RUS" group-title="Информационный" ,Пятый канал
-udp://@235.60.101.14:2015
-#EXTINF:-1 tvg-name="Ves24" group-title="Информационный" ,Россия 24
-udp://@235.60.101.16:2015
-#EXTINF:-1 tvg-name="OTR" group-title="Информационный" ,ОТР
-udp://@235.60.101.18:2015
-#EXTINF:-1 tvg-name="TVC_REG" group-title="Информационный" ,ТВ Центр
-udp://@235.60.101.19:2015
-#EXTINF:-1 tvg-name="MIR" group-title="Информационный" ,Мир
-udp://@235.60.101.27:2015
-#EXTINF:-1 tvg-name="1Pskov" deinterlace=6 group-title="Информационный" ,Первый Псковский
-udp://@235.60.9.1:2015
-#EXTINF:-1 tvg-name="Izvestiy" deinterlace=6 group-title="Информационный" ,Известия
-udp://@239.1.23.181:1234
-#EXTINF:-1 tvg-name="RenTV_REG" group-title="Развлечения" ,Рен ТВ
-udp://@235.60.101.20:2015
-#EXTINF:-1 tvg-name="STS" group-title="Развлечения" ,СТС
-udp://@235.60.101.22:2015
-#EXTINF:-1 tvg-name="DOMASHNIY" group-title="Развлечения" ,Домашний
-udp://@235.60.101.23:2015
-#EXTINF:-1 tvg-name="Friday" group-title="Развлечения" ,Пятница
-udp://@235.60.101.25:2015
-#EXTINF:-1 tvg-name="ZVEZDA" group-title="Развлечения" ,Звезда
-udp://@235.60.101.26:2015
-#EXTINF:-1 tvg-name="TNT_REG" group-title="Развлечения" ,ТНТ
-udp://@235.60.101.28:2015
-#EXTINF:-1 tvg-name="Komedia1" group-title="Развлечения" ,Комедия
-udp://@239.1.1.193:1234
-#EXTINF:-1 tvg-name="Karusel" group-title="Детское" ,Карусель
-udp://@235.60.101.17:2015
-#EXTINF:-1 tvg-name="sovetclass" deinterlace=6 group-title="Кино" ,Советская киноклассика
-udp://@239.1.35.145:1234
-#EXTINF:-1 tvg-name="ntv+4" deinterlace=6 group-title="Кино" ,Киносвидание
-udp://@239.1.23.232:1234
-#EXTINF:-1 tvg-name="Komedia" group-title="Кино" ,Кинокомедия
-udp://@239.1.23.215:1234
-#EXTINF:-1 tvg-name="MosfilmZol" group-title="Кино" ,Золотая коллекция
-udp://@239.1.6.136:1234
-#EXTINF:-1 tvg-name="MUZ_TVnew" group-title="Музыка" ,Муз
-udp://@235.60.101.29:2015
-#EXTINF:-1 tvg-name="KUL" group-title="Культура" ,Россия К
-udp://@235.60.101.15:2015
+#EXTM3U url-tvg="http://teleguide.info"
+
+#EXTINF:-1 tvg-name="1TV" group-title="Информационный",Первый канал
+https://1tv.ru
+
+#EXTINF:-1 tvg-name="RTR_REG" group-title="Информационный",Россия 1
+https://smotrim.ru
+
+#EXTINF:-1 tvg-name="NTV" group-title="Информационный",НТВ
+https://cdnvideo.ru
+
+#EXTINF:-1 tvg-name="Piter5_RUS" group-title="Информационный",Пятый канал
+https://cdnvideo.ru
+
+#EXTINF:-1 tvg-name="Ves24" group-title="Информационный",Россия 24
+https://smotrim.ru
+
+#EXTINF:-1 tvg-name="OTR" group-title="Информационный",ОТР
+https://cdnvideo.ru
+
+#EXTINF:-1 tvg-name="TVC_REG" group-title="Информационный",ТВ Центр
+https://cdnvideo.ru
+
+#EXTINF:-1 tvg-name="MIR" group-title="Информационный",Мир
+https://cdnvideo.ru
+
+#EXTINF:-1 tvg-name="1Pskov" group-title="Информационный",Первый Псковский
+https://mediacdn.ru
+
+#EXTINF:-1 tvg-name="Izvestiy" group-title="Информационный",Известия
+https://cdnvideo.ru
+
+#EXTINF:-1 tvg-name="RenTV_REG" group-title="Развлечения",Рен ТВ
+https://cdnvideo.ru
+
+#EXTINF:-1 tvg-name="STS" group-title="Развлечения",СТС
+https://cdnvideo.ru
+
+#EXTINF:-1 tvg-name="DOMASHNIY" group-title="Развлечения",Домашний
+https://cdnvideo.ru
+
+#EXTINF:-1 tvg-name="Friday" group-title="Развлечения",Пятница
+https://cdnvideo.ru
+
+#EXTINF:-1 tvg-name="ZVEZDA" group-title="Развлечения",Звезда
+https://cdnvideo.ru
+
+#EXTINF:-1 tvg-name="TNT_REG" group-title="Развлечения",ТНТ
+https://cdnvideo.ru
+
+#EXTINF:-1 tvg-name="Komedia1" group-title="Развлечения",Комедия
+https://yandex.ru
+
+#EXTINF:-1 tvg-name="Karusel" group-title="Детское",Карусель
+https://cdnvideo.ru
+
+#EXTINF:-1 tvg-name="sovetclass" group-title="Кино",Советская киноклассика
+https://yandex.ru
+
+#EXTINF:-1 tvg-name="ntv+4" group-title="Кино",Киносвидание
+https://yandex.ru
+
+#EXTINF:-1 tvg-name="Komedia" group-title="Кино",Кинокомедия
+https://yandex.ru
+
+#EXTINF:-1 tvg-name="MosfilmZol" group-title="Кино",Золотая коллекция
+https://yandex.ru
+
+#EXTINF:-1 tvg-name="Hollywood" group-title="Кино",Голливуд
+https://yandex.ru
+
+#EXTINF:-1 tvg-name="DetectiveJam" group-title="Кино",Детектив Jam
+https://yandex.ru
+
+#EXTINF:-1 tvg-name="Kinokult" group-title="Кино",Кинокульт
+https://yandex.ru
+
+#EXTINF:-1 tvg-name="MUZ_TVnew" group-title="Музыка",Муз ТВ
+https://cdnvideo.ru
